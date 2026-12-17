@@ -41,6 +41,7 @@
 <p align="left">
 - <a href="https://discord.gg/3GPUQhtWnp">My discord</a> - A Minecraft server project<br>
 - <a href="https://neophitt.netlify.app">My website</a> - Watch all my projects!<br>
+- <a href="https://coddy.tech/user/neophitt">My Coddy profile</a> - Dev learning<br>
 </p>
 
 ###
