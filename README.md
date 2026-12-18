@@ -21,7 +21,7 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=cs" height="40" alt="csharp" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=java" height="40" alt="java" />
+  <img src="https://skillicons.dev/icons?i=rust" height="40" alt="rust" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript" />
 </div>
